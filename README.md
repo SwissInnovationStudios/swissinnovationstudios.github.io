@@ -10,7 +10,7 @@ The whole organization (this page and every app below it) is one URL-prefix prop
 
 - `robots.txt` blocks nothing and only points to the sitemap. It is the only `robots.txt` that counts for all apps: crawlers ignore one in a sub-path such as `/teide-game/robots.txt`.
 - `sitemap.xml` lists the public pages of all apps. **New app or new page = add it here**, like the link on `index.html`.
-- To keep a page out of search, put `<meta name="robots" content="noindex">` into that page (in the app's own repo) and leave it out of the sitemap. Do not block it in `robots.txt` as well, or Google never sees the `noindex`. The Teide web game (`/teide-game/`) is kept out of search this way.
+- To keep a page out of search, put `<meta name="robots" content="noindex">` into that page (in the app's own repo) and leave it out of the sitemap. Do not block it in `robots.txt` as well, or Google never sees the `noindex`. Both web games (`/teide-game/`, `/lilyword-game/`) are kept out of search this way; the entry points are the app websites.
 
 Details: Lilyword roadmap, item WEB-6.
 
