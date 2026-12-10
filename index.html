@@ -1,55 +1,315 @@
 <!doctype html>
-<html lang="de">
+<html lang="de-CH">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-3364943525952017">
-<title>Swiss Innovation Studios</title>
-<style>
-  :root { --paper: #F4F1E8; --ink: #2A3338; --sky: #C5D3DC; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 24px 16px;
-    background: var(--paper);
-    color: var(--ink);
-    font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  main { max-width: 32rem; text-align: center; }
-  h1 { margin: 0 0 1.5rem; font-size: 1.75rem; font-weight: 600; letter-spacing: 0.01em; }
-  .app {
-    display: inline-block;
-    padding: 0.6rem 1.4rem;
-    border-radius: 999px;
-    background: var(--sky);
-    color: var(--ink);
-    font-weight: 600;
-    text-decoration: none;
-  }
-  .app:hover, .app:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-  .apps { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
-  footer { margin-top: 2.5rem; font-size: 0.9rem; }
-  footer a { color: var(--ink); }
-</style>
+<title>Swiss Innovation Studios – kleine Apps aus Bern</title>
+<meta name="description" content="Kleine, durchdachte Apps aus Bern: das Gleitspiel Teide, das Wortspiel Lilyword, das Partyspiel Truth Dare Sip, OnlyTime und der Priorisierungs-Assistent. Ohne Konto, sofort startklar.">
+<link rel="canonical" href="https://swissinnovationstudios.github.io/">
+<link rel="alternate" hreflang="de" href="https://swissinnovationstudios.github.io/">
+<link rel="alternate" hreflang="en" href="https://swissinnovationstudios.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://swissinnovationstudios.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F1E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15191C" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Swiss Innovation Studios">
+<meta property="og:locale" content="de_CH">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Swiss Innovation Studios – kleine Apps aus Bern">
+<meta property="og:description" content="Spiele und Werkzeuge für Tisch, Hosentasche und Browser. Ohne Konto, sofort startklar.">
+<meta property="og:url" content="https://swissinnovationstudios.github.io/">
+<meta property="og:image" content="https://swissinnovationstudios.github.io/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Swiss Innovation Studios: Kleine Apps, mit Sorgfalt gemacht.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Swiss Innovation Studios",
+  "url": "https://swissinnovationstudios.github.io/",
+  "logo": "https://swissinnovationstudios.github.io/img/sis-logo.png",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bern", "addressCountry": "CH" }
+}
+</script>
 </head>
 <body>
-<main>
-  <h1>Swiss Innovation Studios</h1>
-  <div class="apps">
-    <a class="app" href="https://swissinnovationstudios.github.io/teide/">Teide</a>
-    <a class="app" href="https://swissinnovationstudios.github.io/lilyword/">Lilyword</a>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" aria-label="Swiss Innovation Studios, Startseite">
+      <img src="img/sis-symbol.svg" alt="" width="34" height="34">
+      <span>Swiss Innovation Studios</span>
+    </a>
+    <nav class="top-nav" aria-label="Seite">
+      <a href="#spiele">Spiele</a>
+      <a href="#werkzeuge">Werkzeuge</a>
+      <a href="#studio">Studio</a>
+      <a class="lang" href="en/" hreflang="en" lang="en"><span class="visually-hidden">English version</span><span aria-hidden="true">EN</span></a>
+    </nav>
   </div>
-  <footer>
-    <a href="https://swissinnovationstudios.github.io/teide/impressum.html">Impressum</a>
-    &middot;
-    <a href="https://swissinnovationstudios.github.io/teide/datenschutz.html">Datenschutz Teide</a>
-    &middot;
-    <a href="https://swissinnovationstudios.github.io/lilyword/datenschutz.html">Datenschutz Lilyword</a>
-  </footer>
+</header>
+
+<main id="inhalt">
+
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Ein kleines Studio aus Bern</p>
+    <h1 id="hero-title">Kleine Apps, mit Sorgfalt <em>gemacht.</em></h1>
+    <p class="lead">Spiele und Werkzeuge für den Tisch, die Hosentasche und den Browser. Jede App macht eine Sache, und die richtig. Ohne Konto, sofort startklar.</p>
+  </div>
+  <div class="spread" aria-hidden="true">
+    <picture class="tile tile-ot"><source type="image/avif" srcset="img/icon-onlytime-448.avif"><img src="img/icon-onlytime-448.webp" alt="" width="448" height="448"></picture>
+    <picture class="tile tile-li"><source type="image/avif" srcset="img/icon-lilyword-448.avif"><img src="img/icon-lilyword-448.webp" alt="" width="448" height="448"></picture>
+    <picture class="tile tile-pa"><source type="image/avif" srcset="img/icon-priorisierung-448.avif"><img src="img/icon-priorisierung-448.webp" alt="" width="448" height="448"></picture>
+    <picture class="tile tile-td"><source type="image/avif" srcset="img/icon-truth-dare-sip-448.avif"><img src="img/icon-truth-dare-sip-448.webp" alt="" width="448" height="448"></picture>
+    <picture class="tile tile-te"><source type="image/avif" srcset="img/icon-teide-448.avif"><img src="img/icon-teide-448.webp" alt="" width="448" height="448"></picture>
+  </div>
+</section>
+
+<nav class="index wrap" aria-label="Alle Apps">
+  <div class="index-group">
+    <p class="index-label">Spiele</p>
+    <ol>
+      <li><a href="#teide"><span class="n">01</span>Teide</a></li>
+      <li><a href="#lilyword"><span class="n">02</span>Lilyword</a></li>
+      <li><a href="#truth-dare-sip"><span class="n">03</span>Truth Dare Sip <span class="age"><span aria-hidden="true">18+</span><span class="visually-hidden">ab 18 Jahren</span></span></a></li>
+    </ol>
+  </div>
+  <div class="index-group">
+    <p class="index-label">Werkzeuge</p>
+    <ol start="4">
+      <li><a href="#onlytime"><span class="n">04</span>OnlyTime</a></li>
+      <li><a href="#priorisierungs-assistent"><span class="n">05</span>Priorisierungs-Assistent</a></li>
+    </ol>
+  </div>
+</nav>
+
+<!-- ============================== SPIELE ============================== -->
+<section class="chapter" id="spiele" aria-labelledby="spiele-title">
+  <div class="wrap">
+    <h2 class="chapter-title" id="spiele-title"><span>Spiele</span></h2>
+
+    <!-- 01 Teide -->
+    <article class="app" id="teide" aria-labelledby="teide-title">
+      <div class="app-text">
+        <p class="num" aria-hidden="true">01</p>
+        <h3 id="teide-title">Teide</h3>
+        <p class="kind">Gleitspiel</p>
+        <p class="tagline">Ein Papierflieger, acht Inseln, kein Zeitdruck.</p>
+        <p>Ein ruhiges Flugspiel über den echten Kanarischen Inseln, gebaut aus echten Höhendaten. Such die Thermik, gewinne Höhe und gleite von La&nbsp;Gomera bis Lanzarote. Wer sauber landet, schaltet alle acht Flughäfen als neue Startpunkte frei.</p>
+        <dl class="facts">
+          <dt>Plattformen</dt><dd>iOS, Android und im Browser</dd>
+          <dt>Sprachen</dt><dd>7, darunter Deutsch und Englisch</dd>
+          <dt>Gut zu wissen</dt><dd>Offline spielbar, kein Konto nötig</dd>
+        </dl>
+        <div class="actions">
+          <a class="btn btn-solid" href="https://swissinnovationstudios.github.io/teide-game/">Im Browser spielen</a>
+          <a class="btn" href="https://apps.apple.com/app/id6789296490">App Store <span class="ext" aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.swissinnovationstudios.teide">Google Play <span class="ext" aria-hidden="true">↗</span></a>
+        </div>
+        <a class="more" href="https://swissinnovationstudios.github.io/teide/">Mehr über Teide <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="stage stage-teide">
+        <picture class="teide-sea">
+          <source type="image/avif" srcset="img/teide-archipel-900.avif 900w, img/teide-archipel-1600.avif 1600w" sizes="(min-width: 960px) 660px, 100vw">
+          <img src="img/teide-archipel-900.webp" srcset="img/teide-archipel-900.webp 900w, img/teide-archipel-1600.webp 1600w" sizes="(min-width: 960px) 660px, 100vw" alt="Die Kanarischen Inseln als Low-Poly-Landschaft im tiefblauen Meer, in der Mitte der Teide-Vulkan." width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <picture class="teide-plane">
+          <source type="image/avif" srcset="img/teide-flieger-500.avif 500w, img/teide-flieger-900.avif 900w" sizes="(min-width: 960px) 280px, 42vw">
+          <img src="img/teide-flieger-500.webp" srcset="img/teide-flieger-500.webp 500w, img/teide-flieger-900.webp 900w" sizes="(min-width: 960px) 280px, 42vw" alt="" width="900" height="361" loading="lazy" decoding="async">
+        </picture>
+        <picture class="shot teide-shot">
+          <source type="image/avif" srcset="img/teide-flug-640.avif 640w, img/teide-flug-1200.avif 1200w" sizes="(min-width: 960px) 360px, 55vw">
+          <img src="img/teide-flug-640.webp" srcset="img/teide-flug-640.webp 640w, img/teide-flug-1200.webp 1200w" sizes="(min-width: 960px) 360px, 55vw" alt="Bildschirmfoto aus dem Spiel: Der Papierflieger gleitet am Hang des Teide entlang." width="1200" height="628" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </article>
+
+    <!-- 02 Lilyword -->
+    <article class="app app-flip" id="lilyword" aria-labelledby="lilyword-title">
+      <div class="app-text">
+        <p class="num" aria-hidden="true">02</p>
+        <h3 id="lilyword-title">Lilyword</h3>
+        <p class="kind">Wortspiel am Tisch</p>
+        <p class="tagline">Neun Seerosen, neue Buchstaben, die Uhr läuft.</p>
+        <p>Das Wortspiel für den Spieleabend: Ein Tablet liegt in der Mitte, alle suchen gleichzeitig Wörter, und wer zuerst zehn hat, ruft «Stopp!». Gespielt wird mit Papier und Stift, oder die Handys werden per QR-Code zum Block.</p>
+        <dl class="facts">
+          <dt>Plattformen</dt><dd>Im Browser auf Tablet, Handy und Computer. Apps für iOS und Android folgen.</dd>
+          <dt>Sprache</dt><dd>Deutsch</dd>
+          <dt>Gut zu wissen</dt><dd>Kein Konto nötig, ein Gerät genügt</dd>
+        </dl>
+        <div class="actions">
+          <a class="btn btn-solid" href="https://swissinnovationstudios.github.io/lilyword-game/">Im Browser spielen</a>
+        </div>
+        <a class="more" href="https://swissinnovationstudios.github.io/lilyword/">Mehr über Lilyword <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="stage stage-lilyword">
+        <picture class="cover">
+          <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="img/lilyword-teich-dunkel-900.avif 900w, img/lilyword-teich-dunkel-1600.avif 1600w" sizes="(min-width: 960px) 660px, 100vw">
+          <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="img/lilyword-teich-dunkel-900.webp 900w, img/lilyword-teich-dunkel-1600.webp 1600w" sizes="(min-width: 960px) 660px, 100vw">
+          <source type="image/avif" srcset="img/lilyword-teich-hell-900.avif 900w, img/lilyword-teich-hell-1600.avif 1600w" sizes="(min-width: 960px) 660px, 100vw">
+          <img src="img/lilyword-teich-hell-900.webp" srcset="img/lilyword-teich-hell-900.webp 900w, img/lilyword-teich-hell-1600.webp 1600w" sizes="(min-width: 960px) 660px, 100vw" alt="Bildschirmfoto: neun Seerosenblätter mit Buchstaben treiben auf dem Teich, darunter die Uhr und der Knopf «Stopp!»." width="1600" height="1200" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </article>
+
+    <!-- 03 Truth Dare Sip -->
+    <article class="app" id="truth-dare-sip" aria-labelledby="tds-title">
+      <div class="app-text">
+        <p class="num" aria-hidden="true">03</p>
+        <h3 id="tds-title">Truth Dare Sip</h3>
+        <p class="kind"><span class="age"><span aria-hidden="true">18+</span><span class="visually-hidden">ab 18 Jahren</span></span>Partyspiel für Erwachsene</p>
+        <p class="tagline">Flasche drehen: Wahrheit, Pflicht oder ein Schluck.</p>
+        <p>Für den WG-Abend und das Vorglühen: Die Flasche wählt, das Spiel stellt die passende Aufgabe. Mit Gruppen-Challenges, fünf Schärfegraden und einem Fahrer-Modus für alle, die ohne Alkohol mitspielen.</p>
+        <dl class="facts">
+          <dt>Plattform</dt><dd>Android</dd>
+          <dt>Sprachen</dt><dd>Deutsch, Englisch, Französisch, Spanisch, Italienisch</dd>
+          <dt>Gut zu wissen</dt><dd>Läuft komplett offline. Nur für Erwachsene: Bitte trinkt verantwortungsvoll und achtet die Grenzen aller.</dd>
+        </dl>
+        <div class="actions">
+          <a class="btn btn-solid" href="https://play.google.com/store/apps/details?id=com.swissinnovationstudios.truthdaresip">Google Play <span class="ext" aria-hidden="true">↗</span></a>
+        </div>
+        <a class="more" href="https://swissinnovationstudios.github.io/truth-dare-sip/">Mehr über Truth Dare Sip <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="stage stage-tds">
+        <picture class="tds-tablet">
+          <source type="image/avif" srcset="img/truth-dare-sip-tablet-900.avif 900w, img/truth-dare-sip-tablet-1600.avif 1600w" sizes="(min-width: 960px) 560px, 88vw">
+          <img src="img/truth-dare-sip-tablet-900.webp" srcset="img/truth-dare-sip-tablet-900.webp 900w, img/truth-dare-sip-tablet-1600.webp 1600w" sizes="(min-width: 960px) 560px, 88vw" alt="Tablet mit Truth Dare Sip: Spielerinnen und Spieler sitzen im Kreis um eine Flasche." width="1600" height="1190" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </article>
+  </div>
+</section>
+
+<!-- ============================== WERKZEUGE ============================== -->
+<section class="chapter" id="werkzeuge" aria-labelledby="werkzeuge-title">
+  <div class="wrap">
+    <h2 class="chapter-title" id="werkzeuge-title"><span>Werkzeuge</span></h2>
+    <div class="pair">
+
+      <!-- 04 OnlyTime -->
+      <article class="app app-card" id="onlytime" aria-labelledby="onlytime-title">
+        <figure class="stage stage-onlytime">
+          <picture class="shot window">
+            <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="img/onlytime-dunkel-800.avif 800w, img/onlytime-dunkel-1400.avif 1400w" sizes="(min-width: 960px) 480px, 84vw">
+            <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="img/onlytime-dunkel-800.webp 800w, img/onlytime-dunkel-1400.webp 1400w" sizes="(min-width: 960px) 480px, 84vw">
+            <source type="image/avif" srcset="img/onlytime-hell-800.avif 800w, img/onlytime-hell-1400.avif 1400w" sizes="(min-width: 960px) 480px, 84vw">
+            <img src="img/onlytime-hell-800.webp" srcset="img/onlytime-hell-800.webp 800w, img/onlytime-hell-1400.webp 1400w" sizes="(min-width: 960px) 480px, 84vw" alt="Bildschirmfoto: Monatsübersicht mit Verdienst, Ausgaben und Bilanz in Franken und in Arbeitsstunden, darunter ein Verlaufsdiagramm." width="1400" height="1365" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div class="app-text">
+          <p class="num" aria-hidden="true">04</p>
+          <h3 id="onlytime-title">OnlyTime</h3>
+          <p class="kind">Geld in Arbeitszeit</p>
+          <p class="tagline">Was kostet das, in Stunden deines Lebens?</p>
+          <p>OnlyTime rechnet Preise in die Zeit um, die du dafür arbeitest: mit deinem effektiven Stundenlohn, samt Pendelzeit und unbezahlten Überstunden. Ausgaben erfassen, Monate vergleichen, bewusster entscheiden.</p>
+          <dl class="facts">
+            <dt>Plattform</dt><dd>Im Browser, auch auf dem Handy</dd>
+            <dt>Sprache</dt><dd>Deutsch</dd>
+            <dt>Gut zu wissen</dt><dd>Alle Daten bleiben in deinem Browser. Kein Konto, kein Server.</dd>
+          </dl>
+          <div class="actions">
+            <a class="btn btn-solid" href="https://swissinnovationstudios.github.io/only-time/">OnlyTime öffnen</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 Priorisierungs-Assistent -->
+      <article class="app app-card" id="priorisierungs-assistent" aria-labelledby="pa-title">
+        <figure class="stage stage-prio">
+          <picture class="shot prio-desk">
+            <source type="image/avif" srcset="img/priorisierung-desktop-800.avif 800w, img/priorisierung-desktop-1400.avif 1400w" sizes="(min-width: 960px) 420px, 76vw">
+            <img src="img/priorisierung-desktop-800.webp" srcset="img/priorisierung-desktop-800.webp 800w, img/priorisierung-desktop-1400.webp 1400w" sizes="(min-width: 960px) 420px, 76vw" alt="Bildschirmfoto am Computer: Frage 1 von 10, ob ein produktiver Dienst ausgefallen ist, daneben die Skala der Mindeststufe." width="1400" height="1239" loading="lazy" decoding="async">
+          </picture>
+          <picture class="prio-phone">
+            <source type="image/avif" srcset="img/priorisierung-iphone-360.avif 360w, img/priorisierung-iphone-640.avif 640w" sizes="(min-width: 960px) 170px, 30vw">
+            <img src="img/priorisierung-iphone-360.webp" srcset="img/priorisierung-iphone-360.webp 360w, img/priorisierung-iphone-640.webp 640w" sizes="(min-width: 960px) 170px, 30vw" alt="Derselbe Assistent auf dem iPhone, mit einem Hinweis zur Eskalation." width="640" height="1278" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div class="app-text">
+          <p class="num" aria-hidden="true">05</p>
+          <h3 id="pa-title">Priorisierungs-Assistent</h3>
+          <p class="kind">Priorisierung im Team</p>
+          <p class="tagline">Zehn Fragen bis zur nachvollziehbaren Priorität.</p>
+          <p>Welcher Vorgang ist wirklich dringend? Der Assistent fragt Störung, Sicherheit, Fristen und Nutzen ab und begründet am Ende Priorität, Kategorie und Reihenfolge. So entscheidet ein Team nach denselben Regeln statt nach Bauchgefühl.</p>
+          <dl class="facts">
+            <dt>Plattform</dt><dd>Im Browser, aufs Handy installierbar</dd>
+            <dt>Sprachen</dt><dd>Deutsch, Englisch, Französisch, Italienisch</dd>
+            <dt>Gut zu wissen</dt><dd>Gespeicherte Fälle bleiben in deinem Browser</dd>
+          </dl>
+          <div class="actions">
+            <a class="btn btn-solid" href="https://swissinnovationstudios.github.io/priorisierungs-assistent/">Assistent öffnen</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================== STUDIO ============================== -->
+<section class="studio" id="studio" aria-labelledby="studio-title">
+  <div class="wrap">
+    <h2 class="chapter-title" id="studio-title"><span>Studio</span></h2>
+    <div class="about">
+      <picture class="portrait">
+        <source type="image/avif" srcset="img/portrait-240.avif 240w, img/portrait-460.avif 460w" sizes="220px">
+        <img src="img/portrait-460.webp" srcset="img/portrait-240.webp 240w, img/portrait-460.webp 460w" sizes="220px" alt="Gabriel, Gründer von Swiss Innovation Studios" width="460" height="460" loading="lazy" decoding="async">
+      </picture>
+      <div class="about-text">
+        <p class="quote">Wirkung vor Aktivität, Klarheit vor Komplexität.</p>
+        <p>Hinter Swiss Innovation Studios steht Gabriel. Im Beruf verantwortet er komplexe technische IT-Systeme, und daneben gehen ihm die Ideen nie aus: Ein Papierflieger wird zum Gleitspiel über den Kanaren, ein Preisschild zur Frage, wie viele Arbeitsstunden darin stecken, und das ewige «Was zuerst?» im Team zum Priorisierungs-Assistenten. In Bern macht er daraus kleine Apps, die genau eine Aufgabe gut lösen.</p>
+      </div>
+    </div>
+    <ul class="principles">
+      <li><h3>Eine Sache, gut gemacht</h3><p>Jede App hat eine klare Aufgabe. Lieber wenige Knöpfe, die stimmen, als viele halbe Funktionen.</p></li>
+      <li><h3>Sofort loslegen</h3><p>Kein Konto, keine Anmeldung. Öffnen und spielen oder rechnen, auf dem Gerät, das gerade zur Hand ist.</p></li>
+      <li><h3>Von der Idee zur App</h3><p>Viele Ideen, schnell ausprobiert. Was im Alltag trägt, wird zur App: in Bern entworfen, gebaut und gepflegt.</p></li>
+    </ul>
+    <div class="contact">
+      <p>Fragen, Ideen oder einen Fehler gefunden?</p>
+      <a class="mail" href="mailto:swissinnovationstudios@gmail.com">swissinnovationstudios@gmail.com</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <picture class="foot-logo">
+        <img src="img/sis-logo.svg" alt="Swiss Innovation Studios" width="850" height="710" loading="lazy" decoding="async">
+      </picture>
+      <p>© 2026 Swiss Innovation Studios, Bern</p>
+    </div>
+    <nav class="foot-nav" aria-label="Rechtliches">
+      <p class="foot-label">Rechtliches</p>
+      <ul>
+        <li><a href="https://swissinnovationstudios.github.io/teide/impressum.html">Impressum</a></li>
+      </ul>
+      <p class="foot-label">Datenschutz</p>
+      <ul>
+        <li><a href="https://swissinnovationstudios.github.io/teide/datenschutz.html">Teide</a></li>
+        <li><a href="https://swissinnovationstudios.github.io/lilyword/datenschutz.html">Lilyword</a></li>
+        <li><a href="https://swissinnovationstudios.github.io/truth-dare-sip/privacy">Truth Dare Sip</a></li>
+        <li><a href="https://swissinnovationstudios.github.io/only-time/">OnlyTime</a> <span class="hint">(in der App)</span></li>
+        <li><a href="https://swissinnovationstudios.github.io/priorisierungs-assistent/datenschutz.html">Priorisierungs-Assistent</a></li>
+      </ul>
+    </nav>
+    <p class="foot-note">Diese Seite setzt keine Cookies und lädt nichts von fremden Servern. Schriften: Fraunces und Instrument Sans, <a href="fonts/OFL-Fraunces.txt">SIL&nbsp;Open&nbsp;Font&nbsp;License</a>.</p>
+  </div>
+</footer>
 </body>
 </html>
